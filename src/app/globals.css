@@ -1,0 +1,271 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1c2430;
+  --surface: #ffffff;
+  /* Kept for small component fills (thumbnails, hovers) — never a section bg. */
+  --surface-muted: #f4f6f8;
+  --ink: #1c2430;
+  --ink-muted: #5b6474;
+  --accent: #45556e;
+  --accent-soft: #c3cbda;
+  --accent-contrast: #9aa9c4;
+  --charcoal: #45556e;
+  --charcoal-2: #37445a;
+  --border: #e1e5ea;
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-inter);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-charcoal: var(--charcoal);
+  --color-charcoal-2: var(--charcoal-2);
+  --color-border: var(--border);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+/* Premium display type — tighter tracking, optical sizing at large sizes. */
+h1.font-display,
+h2.font-display {
+  letter-spacing: -0.03em;
+}
+
+.container-x {
+  width: 100%;
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container-x {
+    padding-inline: 2.5rem;
+  }
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* On charcoal backgrounds the accent equals the background, so lift it. */
+.eyebrow-dark {
+  color: var(--accent-contrast);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Premium card — hairline border, soft lift, gradient sheen on hover. */
+.card {
+  position: relative;
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow:
+    0 1px 2px rgb(28 36 48 / 0.04),
+    0 8px 24px -12px rgb(28 36 48 / 0.08);
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    140deg,
+    rgb(69 85 110 / 0.35),
+    transparent 40%,
+    transparent 60%,
+    rgb(69 85 110 / 0.18)
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: rgb(69 85 110 / 0.28);
+  box-shadow:
+    0 1px 2px rgb(28 36 48 / 0.05),
+    0 20px 44px -20px rgb(28 36 48 / 0.22);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+/* Panels that hold interactive content shouldn't move under the cursor. */
+.card-static:hover {
+  transform: none;
+  border-color: var(--border);
+}
+
+/* Dark-surface variant for cards sitting on charcoal sections. */
+.card-dark {
+  border-color: rgb(255 255 255 / 0.1);
+  background: linear-gradient(
+    160deg,
+    rgb(255 255 255 / 0.07),
+    rgb(255 255 255 / 0.02)
+  );
+  box-shadow: 0 24px 48px -28px rgb(0 0 0 / 0.7);
+  backdrop-filter: blur(8px);
+}
+
+.card-dark:hover {
+  border-color: rgb(255 255 255 / 0.22);
+  box-shadow: 0 28px 56px -26px rgb(0 0 0 / 0.8);
+}
+
+/* Inner-page hero: charcoal with a soft overhead light. */
+.hero-dark {
+  position: relative;
+  background:
+    radial-gradient(90% 70% at 20% 0%, rgb(255 255 255 / 0.09) 0%, transparent 65%),
+    linear-gradient(160deg, #4b5c77 0%, var(--charcoal) 40%, #2b3548 100%);
+}
+
+/* Hairline divider that fades at both ends. */
+.rule-fade {
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--border),
+    transparent
+  );
+}
+
+/* Home hero (cinematic) — scoped to that section only. */
+.hero-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #8fa4c1;
+  opacity: 0.95;
+}
+
+.hero-heading {
+  font-weight: 400;
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+  font-size: clamp(3.625rem, 5.2vw, 5.125rem);
+}
+
+@media (max-width: 640px) {
+  .hero-heading {
+    letter-spacing: -0.02em;
+  }
+}
+
+@keyframes hero-video-pan {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.03);
+  }
+}
+
+.hero-video {
+  animation: hero-video-pan 16s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate;
+}
+
+@keyframes hero-progress {
+  0%,
+  100% {
+    transform: scaleX(0.18);
+  }
+  50% {
+    transform: scaleX(0.9);
+  }
+}
+
+.hero-progress-line {
+  transform-origin: left;
+  animation: hero-progress 5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-33.3333%);
+  }
+}
+
+.marquee-track {
+  animation: marquee 60s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
