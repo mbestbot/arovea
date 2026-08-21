@@ -141,6 +141,8 @@ export type PortfolioItem = {
   client: string;
   category: PortfolioCategory;
   hue: number; // drives the placeholder gradient until real media is supplied
+  image?: string; // path to portfolio image (e.g., /portfolio/coastal-brew-product.png)
+  link?: string; // external link (e.g., Instagram URL)
 };
 
 export const portfolioCategories: PortfolioCategory[] = [
@@ -162,32 +164,40 @@ export const portfolioItems: PortfolioItem[] = [
     hue: 28,
   },
   {
-    slug: "coastal-brew-product",
-    title: "Coastal Brew Product Line",
-    client: "Coastal Brew Co.",
-    category: "Product Photography",
+    slug: "isuzu-scab-z",
+    title: "Isuzu S-CAB Z Campaign",
+    client: "Isuzu",
+    category: "Social Content",
     hue: 200,
+    image: "/portfolio/coastal-brew-product.png",
+    link: "https://www.instagram.com/p/DU7bDd4jFWg/?igsi=MWltdzZ3OWNuMmp1aA==",
   },
   {
-    slug: "summit-launch",
-    title: "Summit Product Launch",
-    client: "Summit Technologies",
-    category: "Event Coverage",
+    slug: "shoolin-palace",
+    title: "Shoolin Palace — Luxury Resort Reel",
+    client: "Shoolin Palace",
+    category: "Brand Films",
     hue: 340,
+    image: "/portfolio/shoolin-palace.png",
+    link: "https://www.instagram.com/p/DbAohDnAt5b/?igsi=MThheXJuY2F3em45NQ==",
   },
   {
-    slug: "aria-hotels-brand-film",
-    title: "Aria Hotels — Brand Film",
-    client: "Aria Hotels & Resorts",
+    slug: "skin-clinic-mangalore",
+    title: "The Skin Clinic — Laser Therapy Reel",
+    client: "The Skin Clinic",
     category: "Brand Films",
     hue: 45,
+    image: "/portfolio/temp-card-3.png",
+    link: "https://www.instagram.com/reel/DXwb61rMTWw/?igsi=MTg5M255OXlkZ3hw",
   },
   {
-    slug: "verve-social-campaign",
-    title: "Verve Fitness — Reel Campaign",
-    client: "Verve Fitness",
+    slug: "betta-restobar",
+    title: "Betta Restobar — Food & Dining Reel",
+    client: "Betta Restobar",
     category: "Social Content",
     hue: 160,
+    image: "/portfolio/betta-restobar.png",
+    link: "https://www.instagram.com/reel/DbIsj_JTjb5/?igsi=N3R1OHU4NzcwMTc1",
   },
   {
     slug: "north-college-convocation",
@@ -213,11 +223,10 @@ export const portfolioItems: PortfolioItem[] = [
 ];
 
 export const featuredPortfolioSlugs = [
-  "coastal-brew-product",
-  "summit-launch",
-  "aria-hotels-brand-film",
-  "verve-social-campaign",
-  "harbourview-corporate",
+  "isuzu-scab-z",
+  "shoolin-palace",
+  "skin-clinic-mangalore",
+  "betta-restobar",
 ];
 
 export type Testimonial = {
