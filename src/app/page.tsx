@@ -104,7 +104,7 @@ export default function Home() {
         </div>
 
         <div
-          className="animate-fade-up absolute inset-x-0 bottom-8 z-10 hidden items-end justify-between px-[7vw] sm:flex sm:px-[9vw] lg:px-[10vw] xl:px-[11vw]"
+          className="animate-fade-up absolute inset-x-0 bottom-8 z-10 hidden items-end px-[7vw] sm:flex sm:px-[9vw] lg:px-[10vw] xl:px-[11vw]"
           style={{ animationDelay: "520ms" }}
         >
           <div
@@ -113,18 +113,6 @@ export default function Home() {
           >
             <p>Mangalore</p>
             <p>India</p>
-          </div>
-          <div
-            className="flex flex-col items-end gap-2 text-[11px] font-medium tracking-[0.2em] uppercase"
-            style={{ color: "rgba(244,242,238,0.58)" }}
-          >
-            <div className="flex items-center gap-4">
-              <span>Reel 01</span>
-              <span>01 / 05</span>
-            </div>
-            <span className="h-[1.5px] w-28 overflow-hidden rounded-full bg-[rgba(244,242,238,0.22)]">
-              <span className="hero-progress-line block h-full w-full bg-[#8FA4C1]" />
-            </span>
           </div>
         </div>
       </section>

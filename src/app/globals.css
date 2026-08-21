@@ -221,21 +221,6 @@ h2.font-display {
   animation: hero-video-pan 16s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate;
 }
 
-@keyframes hero-progress {
-  0%,
-  100% {
-    transform: scaleX(0.18);
-  }
-  50% {
-    transform: scaleX(0.9);
-  }
-}
-
-.hero-progress-line {
-  transform-origin: left;
-  animation: hero-progress 5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-}
-
 @keyframes marquee {
   from {
     transform: translateX(0);
