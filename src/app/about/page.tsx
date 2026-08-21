@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 const values = [
   {
     title: "Strategy first",
-    body: "Every shoot starts with a clear brief — who it's for, where it lives, and what it needs to do for the brand.",
+    body: "Every shoot starts with a clear brief: who it's for, where it lives, and what it needs to do for the brand.",
   },
   {
     title: "Craft over noise",
@@ -32,7 +32,7 @@ export default function AboutPage() {
         <div className="container-x">
           <p className="eyebrow text-white/70">About Arovea</p>
           <h1 className="font-display text-balance mt-4 max-w-3xl text-4xl text-white sm:text-5xl">
-            A media studio built for brands that want to be seen &mdash; and remembered.
+            A media studio built for brands that want to be seen and remembered.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/65">
             {siteConfig.description}
@@ -61,14 +61,14 @@ export default function AboutPage() {
             </p>
             <p>
               That&rsquo;s why we combine content strategy and creative planning with
-              video production, photography, branding, and digital marketing &mdash;
+              video production, photography, branding, and digital marketing,
               rather than treating each as a separate vendor relationship. From
               corporate shoots and product photography to full brand films and
               social content, one team carries the idea from brief to final cut.
             </p>
             <p>
               We&rsquo;re based in Mangalore and work with businesses, restaurants,
-              hotels, colleges, creators, and events &mdash; delivering across India
+              hotels, colleges, creators, and events, delivering across India
               for brands who want their content to actually do something.
             </p>
           </Reveal>

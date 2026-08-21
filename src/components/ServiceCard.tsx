@@ -14,18 +14,9 @@ export default function ServiceCard({
       className="group relative flex h-full min-h-[220px] flex-col rounded-[16px] border bg-white p-6 transition-[transform,border-color] duration-[450ms] !border-[rgba(11,31,51,0.12)] hover:-translate-y-[3px] hover:!border-[rgba(11,31,51,0.32)] sm:min-h-[250px] lg:min-h-[270px]"
       style={{ transitionTimingFunction: EASE }}
     >
-      <div className="flex items-center justify-between">
-        <span className="font-display text-sm tabular-nums text-[#8FA4C1]">
-          {String(index + 1).padStart(2, "0")}
-        </span>
-        <span
-          aria-hidden="true"
-          className="text-base leading-none text-[#0B1F33] opacity-0 transition-[transform,opacity] duration-[450ms] group-hover:translate-x-[3px] group-hover:-translate-y-[3px] group-hover:opacity-100"
-          style={{ transitionTimingFunction: EASE }}
-        >
-          &#8599;
-        </span>
-      </div>
+      <span className="font-display text-sm tabular-nums text-[#8FA4C1]">
+        {String(index + 1).padStart(2, "0")}
+      </span>
 
       <div className="mt-4 h-px w-full bg-[rgba(11,31,51,0.1)]" />
 

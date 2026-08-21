@@ -14,11 +14,11 @@ const placeholderPosts = [
   {
     title: "Behind the scenes of a brand film shoot",
     excerpt:
-      "A look at how we go from brief to final cut — planning, production, and post.",
+      "A look at how we go from brief to final cut: planning, production, and post.",
   },
   {
     title: "What makes a product photo actually convert",
-    excerpt: "Lighting, composition, and context — the details that move product shots from decent to on-brand.",
+    excerpt: "Lighting, composition, and context: the details that move product shots from decent to on-brand.",
   },
   {
     title: "Building a social content calendar that doesn't burn out your team",
@@ -44,7 +44,7 @@ export default function BlogPage() {
             <SectionHeading
               eyebrow="Coming soon"
               title="We're writing our first stories."
-              description="This section is ready to publish — sample layout shown below."
+              description="This section is ready to publish. Sample layout shown below."
             />
           </Reveal>
           <div className="mt-12 grid gap-5 md:grid-cols-3">

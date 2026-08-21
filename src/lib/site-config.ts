@@ -9,7 +9,7 @@ export const siteConfig = {
   shortName: "Arovea",
   tagline: "We help brands drive growth through visual content",
   description:
-    "Arovea Media Works is a creative media and production agency helping brands drive growth through impactful visual experiences — from content strategy and creative planning to video production, content creation, branding, and digital marketing.",
+    "Arovea Media Works is a creative media and production agency helping brands drive growth through impactful visual experiences, from content strategy and creative planning to video production, content creation, branding, and digital marketing.",
   founded: "2025",
   location: "Mangalore, Karnataka",
   serviceArea:
@@ -81,7 +81,7 @@ export const services: Service[] = [
     slug: "event-coverage",
     name: "Event Coverage",
     description:
-      "Full photo and video coverage for corporate events, launches, and brand activations — captured cinematically.",
+      "Full photo and video coverage for corporate events, launches, and brand activations, captured cinematically.",
     featured: true,
   },
   {
@@ -174,7 +174,7 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     slug: "shoolin-palace",
-    title: "Shoolin Palace — Luxury Resort Reel",
+    title: "Shoolin Palace: Luxury Resort Reel",
     client: "Shoolin Palace",
     category: "Brand Films",
     hue: 340,
@@ -183,7 +183,7 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     slug: "skin-clinic-mangalore",
-    title: "The Skin Clinic — Laser Therapy Reel",
+    title: "The Skin Clinic: Laser Therapy Reel",
     client: "The Skin Clinic",
     category: "Brand Films",
     hue: 45,
@@ -192,7 +192,7 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     slug: "betta-restobar",
-    title: "Betta Restobar — Food & Dining Reel",
+    title: "Betta Restobar: Food & Dining Reel",
     client: "Betta Restobar",
     category: "Social Content",
     hue: 160,
@@ -239,7 +239,7 @@ export type Testimonial = {
 export const testimonials: Testimonial[] = [
   {
     quote:
-      "Arovea understood our brand from the first call. The final films were exactly the tone we were after — polished, but never generic.",
+      "Arovea understood our brand from the first call. The final films were exactly the tone we were after: polished, but never generic.",
     name: "Client Name",
     role: "Marketing Lead, Brand Name",
   },
@@ -251,7 +251,7 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote:
-      "They covered our launch event without ever getting in the way — and the highlight reel they delivered is still what we use in every pitch.",
+      "They covered our launch event without ever getting in the way, and the highlight reel they delivered is still what we use in every pitch.",
     name: "Client Name",
     role: "Events Manager, Brand Name",
   },

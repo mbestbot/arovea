@@ -8,7 +8,7 @@ import { services, siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: `Services | ${siteConfig.name}`,
   description:
-    "Photography, videography, corporate shoots, product photography, event coverage, brand shoots, social media management, advertising and design — from Arovea Media Works.",
+    "Photography, videography, corporate shoots, product photography, event coverage, brand shoots, social media management, advertising and design from Arovea Media Works.",
 };
 
 export default function ServicesPage() {
@@ -21,7 +21,7 @@ export default function ServicesPage() {
             Everything a brand needs to look and sound like itself.
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/65">
-            Pricing is tailored to each project &mdash; get in touch for a quote
+            Pricing is tailored to each project. Get in touch for a quote
             based on scope, timeline, and deliverables.
           </p>
         </div>

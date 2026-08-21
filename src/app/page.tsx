@@ -64,7 +64,7 @@ export default function Home() {
             className="hero-eyebrow animate-fade-up"
             style={{ animationDelay: "0ms" }}
           >
-            Media &amp; Production Agency &mdash; {siteConfig.location}
+            Media &amp; Production Agency, {siteConfig.location}
           </p>
           <h1
             className="hero-heading font-display animate-fade-up mt-[30px] max-w-[760px] text-[#F4F2EE]"
@@ -156,14 +156,14 @@ export default function Home() {
           <Reveal>
             <SectionHeading
               eyebrow="Who we are"
-              title="Strategy, storytelling, and execution — under one roof."
+              title="Strategy, storytelling, and execution, under one roof."
             />
           </Reveal>
           <Reveal delay={120} className="space-y-5 text-base leading-relaxed text-ink-muted">
             <p>
               Arovea Media Works stands out by combining content strategy, creative
               direction, production, and execution in a single studio. We focus on
-              creating purposeful content that doesn&rsquo;t just look good &mdash; it
+              creating purposeful content that doesn&rsquo;t just look good, it
               helps brands build visibility, connect with their audience, and grow.
             </p>
             <p>
@@ -198,7 +198,7 @@ export default function Home() {
             </h2>
             <p className="mt-5 max-w-[520px] text-base leading-relaxed text-[#667085]">
               From a single product shoot to full-scale social content
-              management — every service is built to work together.
+              management, every service is built to work together.
             </p>
           </Reveal>
 
@@ -213,15 +213,9 @@ export default function Home() {
           <div className="mt-12">
             <Link
               href="/services"
-              className="group inline-flex items-center gap-2 border-b pb-1 text-sm font-semibold text-[#0B1F33] transition-colors duration-300 ease-out !border-[rgba(11,31,51,0.25)] hover:!border-[#0B1F33]"
+              className="inline-flex border-b pb-1 text-sm font-semibold text-[#0B1F33] transition-colors duration-300 ease-out !border-[rgba(11,31,51,0.25)] hover:!border-[#0B1F33]"
             >
               View all services
-              <span
-                aria-hidden="true"
-                className="inline-flex transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-x-1"
-              >
-                &rarr;
-              </span>
             </Link>
           </div>
         </div>

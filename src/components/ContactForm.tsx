@@ -80,7 +80,7 @@ export default function ContactForm() {
   };
 
   const mailHref = `mailto:${siteConfig.email}?subject=${encodeURIComponent(
-    "Project enquiry — " + (form.name || "New enquiry")
+    "Project enquiry: " + (form.name || "New enquiry")
   )}&body=${encodeURIComponent(buildMessage(form))}`;
 
   return (

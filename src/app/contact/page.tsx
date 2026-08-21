@@ -5,7 +5,7 @@ import { siteConfig, whatsappLink } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: `Contact | ${siteConfig.name}`,
-  description: "Get a quote from Arovea Media Works — Mangalore's media and production studio.",
+  description: "Get a quote from Arovea Media Works, Mangalore's media and production studio.",
 };
 
 export default function ContactPage() {
