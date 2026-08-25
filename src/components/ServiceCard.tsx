@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Service } from "@/lib/site-config";
 
 const EASE = "cubic-bezier(0.22,1,0.36,1)";
@@ -27,30 +28,40 @@ export default function ServiceCard({
         {service.name}
       </h3>
 
-      {/* Media preview — reveals on hover. Swap the placeholder gradient
-          below for a real still/clip once production imagery exists for
-          this service (per-slug asset can key off `service.slug`). */}
+      {/* Media preview — reveals on hover */}
       <div
         className="grid grid-rows-[0fr] transition-[grid-template-rows] duration-[450ms] group-hover:grid-rows-[1fr]"
         style={{ transitionTimingFunction: EASE }}
       >
         <div className="overflow-hidden">
           <div className="relative mt-4 aspect-[16/9] w-full overflow-hidden rounded-[10px]">
-            <div
-              className="absolute inset-0 scale-100 transition-transform duration-[450ms] group-hover:scale-[1.03]"
-              style={{
-                transitionTimingFunction: EASE,
-                background:
-                  "linear-gradient(155deg, #0B1F33 0%, #1B2C40 45%, #0B0D10 100%)",
-              }}
-            />
-            <div
-              className="absolute inset-0 opacity-30 mix-blend-overlay"
-              style={{
-                backgroundImage:
-                  "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E\")",
-              }}
-            />
+            {service.image ? (
+              <Image
+                src={service.image}
+                alt={service.name}
+                fill
+                className="absolute inset-0 object-cover transition-transform duration-[450ms] group-hover:scale-[1.03]"
+                style={{ transitionTimingFunction: EASE }}
+              />
+            ) : (
+              <div
+                className="absolute inset-0 scale-100 transition-transform duration-[450ms] group-hover:scale-[1.03]"
+                style={{
+                  transitionTimingFunction: EASE,
+                  background:
+                    "linear-gradient(155deg, #0B1F33 0%, #1B2C40 45%, #0B0D10 100%)",
+                }}
+              />
+            )}
+            {!service.image && (
+              <div
+                className="absolute inset-0 opacity-30 mix-blend-overlay"
+                style={{
+                  backgroundImage:
+                    "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E\")",
+                }}
+              />
+            )}
             <div className="absolute inset-0 bg-gradient-to-t from-[#0B0D10]/60 via-transparent to-transparent" />
             <div className="absolute inset-0 ring-1 ring-inset ring-white/[0.06]" />
           </div>

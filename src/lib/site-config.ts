@@ -53,6 +53,7 @@ export type Service = {
   name: string;
   description: string;
   featured: boolean;
+  image?: string;
 };
 
 export const services: Service[] = [
@@ -62,6 +63,7 @@ export const services: Service[] = [
     description:
       "Polished corporate photography and video for leadership teams, offices, and internal & external communications.",
     featured: true,
+    image: "/services/corporate-shoots.png",
   },
   {
     slug: "reels-social-content",
@@ -69,6 +71,7 @@ export const services: Service[] = [
     description:
       "Scroll-stopping short-form video and social content built for reach, retention, and brand recall.",
     featured: true,
+    image: "/services/reels-social-content.png",
   },
   {
     slug: "product-photography",
@@ -76,6 +79,7 @@ export const services: Service[] = [
     description:
       "Clean, considered product imagery for e-commerce, catalogues, campaigns, and social.",
     featured: true,
+    image: "/services/product-photography.png",
   },
   {
     slug: "event-coverage",
@@ -83,6 +87,7 @@ export const services: Service[] = [
     description:
       "Full photo and video coverage for corporate events, launches, and brand activations, captured cinematically.",
     featured: true,
+    image: "/services/event-coverage.png",
   },
   {
     slug: "brand-shoots",
@@ -90,6 +95,7 @@ export const services: Service[] = [
     description:
       "Photography and film that define how a brand looks, feels, and is remembered.",
     featured: true,
+    image: "/services/brand-shoots.png",
   },
   {
     slug: "social-media-management",
@@ -97,6 +103,7 @@ export const services: Service[] = [
     description:
       "End-to-end content strategy, planning, and publishing across platforms.",
     featured: true,
+    image: "/services/social-media-management.png",
   },
   {
     slug: "videography",
@@ -200,6 +207,13 @@ export const portfolioItems: PortfolioItem[] = [
     link: "https://www.instagram.com/reel/DbIsj_JTjb5/?igsi=N3R1OHU4NzcwMTc1",
   },
   {
+    slug: "rohan-corporation",
+    title: "Rohan Corporation Brand Film",
+    client: "Rohan Corporation",
+    category: "Corporate Shoots",
+    hue: 32,
+  },
+  {
     slug: "north-college-convocation",
     title: "North College Convocation",
     client: "North College",
@@ -227,6 +241,7 @@ export const featuredPortfolioSlugs = [
   "shoolin-palace",
   "skin-clinic-mangalore",
   "betta-restobar",
+  "rohan-corporation",
 ];
 
 export type Testimonial = {
@@ -257,16 +272,9 @@ export const testimonials: Testimonial[] = [
   },
 ];
 
-export const clientLogos: string[] = [
-  "Harbourview Group",
-  "Coastal Brew Co.",
-  "Summit Technologies",
-  "Aria Hotels & Resorts",
-  "Verve Fitness",
-  "North College",
-  "Lumen Restaurant & Bar",
-  "Orbit Studio",
-];
+export const clientLogos: string[] = featuredPortfolioSlugs
+  .map((slug) => portfolioItems.find((p) => p.slug === slug)?.client)
+  .filter((name): name is string => Boolean(name));
 
 export const stats = [
   { value: "2025", label: "Founded in Mangalore" },
