@@ -43,7 +43,6 @@ export const navLinks = [
   { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
   { href: "/portfolio", label: "Portfolio" },
-  { href: "/clients", label: "Clients" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ] as const;
@@ -212,27 +211,6 @@ export const portfolioItems: PortfolioItem[] = [
     client: "Rohan Corporation",
     category: "Corporate Shoots",
     hue: 32,
-  },
-  {
-    slug: "north-college-convocation",
-    title: "North College Convocation",
-    client: "North College",
-    category: "Event Coverage",
-    hue: 265,
-  },
-  {
-    slug: "lumen-restaurant",
-    title: "Lumen Restaurant Brand Shoot",
-    client: "Lumen Restaurant & Bar",
-    category: "Brand Films",
-    hue: 15,
-  },
-  {
-    slug: "orbit-studio-corporate",
-    title: "Orbit Studio Team & Office",
-    client: "Orbit Studio",
-    category: "Corporate Shoots",
-    hue: 210,
   },
 ];
 
