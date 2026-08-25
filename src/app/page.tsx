@@ -38,6 +38,7 @@ export default function Home() {
           </video>
 
           {/* Layered cinematic treatment — frames the footage instead of masking it */}
+          <div className="absolute inset-0 bg-black/35" />
           <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(11,13,16,0.5)_0%,transparent_32%)]" />
           <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(11,13,16,0.62)_0%,transparent_55%)]" />
           <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(11,13,16,0.4)_0%,transparent_40%)]" />

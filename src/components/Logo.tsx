@@ -1,23 +1,28 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Logo({ dark = false }: { dark?: boolean }) {
   return (
-    <Link href="/" className="group flex flex-col leading-none">
-      <span
-        className={`font-display text-2xl tracking-tight ${
-          dark ? "text-white" : "text-ink"
-        }`}
-      >
-        Arovea
-        <span className={dark ? "text-accent-contrast" : "text-accent"}>.</span>
-      </span>
-      <span
-        className={`mt-0.5 text-[0.6rem] font-semibold tracking-[0.3em] uppercase ${
-          dark ? "text-white/60" : "text-ink-muted"
-        }`}
-      >
-        Media Works
-      </span>
+    <Link href="/" className="group flex items-center">
+      {dark ? (
+        <Image
+          src="/logo-white.png"
+          alt="Arovéa Media Works"
+          width={1431}
+          height={446}
+          priority
+          className="h-9 w-auto sm:h-10"
+        />
+      ) : (
+        <Image
+          src="/logo.png"
+          alt="Arovéa Media Works"
+          width={3449}
+          height={1260}
+          priority
+          className="h-9 w-auto sm:h-10"
+        />
+      )}
     </Link>
   );
 }

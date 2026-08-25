@@ -50,7 +50,7 @@ export default function ContactPage() {
                 </li>
                 <li>
                   <p className="text-ink-muted">Studio</p>
-                  <p className="text-ink">{siteConfig.location}</p>
+                  <p className="text-ink">{siteConfig.address}</p>
                 </li>
                 <li>
                   <p className="text-ink-muted">WhatsApp</p>
@@ -96,8 +96,8 @@ export default function ContactPage() {
               <iframe
                 title="Studio location"
                 src={`https://maps.google.com/maps?q=${encodeURIComponent(
-                  siteConfig.location
-                )}&z=12&output=embed`}
+                  siteConfig.address
+                )}&z=15&output=embed`}
                 className="h-56 w-full grayscale"
                 loading="lazy"
               />
