@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import ClientLogos from "@/components/ClientLogos";
-import TestimonialCard from "@/components/TestimonialCard";
 import CTASection from "@/components/CTASection";
 import Reveal from "@/components/Reveal";
-import { siteConfig, testimonials } from "@/lib/site-config";
+import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: `Clients | ${siteConfig.name}`,
@@ -31,25 +30,6 @@ export default function ClientsPage() {
           <Reveal delay={100} className="mt-10">
             <ClientLogos />
           </Reveal>
-        </div>
-      </section>
-
-      <section className="border-t border-border py-24">
-        <div className="container-x">
-          <Reveal>
-            <SectionHeading
-              eyebrow="In their words"
-              title="What clients say about working with us"
-              align="center"
-            />
-          </Reveal>
-          <div className="mt-12 grid gap-5 md:grid-cols-3">
-            {testimonials.map((t, i) => (
-              <Reveal key={t.name + t.quote.slice(0, 10)} delay={i * 80} className="h-full">
-                <TestimonialCard t={t} />
-              </Reveal>
-            ))}
-          </div>
         </div>
       </section>
 

@@ -244,34 +244,6 @@ export const featuredPortfolioSlugs = [
   "rohan-corporation",
 ];
 
-export type Testimonial = {
-  quote: string;
-  name: string;
-  role: string;
-};
-
-// TODO: replace with real client testimonials
-export const testimonials: Testimonial[] = [
-  {
-    quote:
-      "Arovea understood our brand from the first call. The final films were exactly the tone we were after: polished, but never generic.",
-    name: "Client Name",
-    role: "Marketing Lead, Brand Name",
-  },
-  {
-    quote:
-      "From concept to delivery, the whole process was smooth. Our product shoot turned around faster than we expected, and the quality spoke for itself.",
-    name: "Client Name",
-    role: "Founder, Brand Name",
-  },
-  {
-    quote:
-      "They covered our launch event without ever getting in the way, and the highlight reel they delivered is still what we use in every pitch.",
-    name: "Client Name",
-    role: "Events Manager, Brand Name",
-  },
-];
-
 export const clientLogos: string[] = featuredPortfolioSlugs
   .map((slug) => portfolioItems.find((p) => p.slug === slug)?.client)
   .filter((name): name is string => Boolean(name));

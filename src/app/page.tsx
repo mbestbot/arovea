@@ -3,7 +3,6 @@ import Button from "@/components/Button";
 import SectionHeading from "@/components/SectionHeading";
 import ServiceCard from "@/components/ServiceCard";
 import PortfolioTile from "@/components/PortfolioTile";
-import TestimonialCard from "@/components/TestimonialCard";
 import LogoMarquee from "@/components/LogoMarquee";
 import Reveal from "@/components/Reveal";
 import Stats from "@/components/Stats";
@@ -13,7 +12,6 @@ import {
   portfolioItems,
   services,
   siteConfig,
-  testimonials,
 } from "@/lib/site-config";
 
 const featuredServices = services.filter((s) => s.featured);
@@ -241,25 +239,6 @@ export default function Home() {
                   item={item}
                   className={i === 0 ? "sm:aspect-[16/10] lg:aspect-[4/5]" : ""}
                 />
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="border-t border-border py-24">
-        <div className="container-x">
-          <Reveal>
-            <SectionHeading
-              eyebrow="In their words"
-              title="What clients say about working with us"
-            />
-          </Reveal>
-          <div className="mt-12 grid gap-5 md:grid-cols-3">
-            {testimonials.map((t, i) => (
-              <Reveal key={t.name + t.quote.slice(0, 10)} delay={i * 80} className="h-full">
-                <TestimonialCard t={t} />
               </Reveal>
             ))}
           </div>
