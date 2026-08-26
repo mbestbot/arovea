@@ -100,7 +100,19 @@ export default function ContactPage() {
                 )}&z=15&output=embed`}
                 className="h-56 w-full grayscale"
                 loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
               />
+              <div className="flex items-center justify-between gap-4 border-t border-border bg-surface-muted px-4 py-3 text-xs text-ink-muted">
+                <p>{siteConfig.name}</p>
+                <a
+                  href={siteConfig.mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-ink transition-colors hover:text-accent"
+                >
+                  Open in Maps
+                </a>
+              </div>
             </div>
           </Reveal>
         </div>

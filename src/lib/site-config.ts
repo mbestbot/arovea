@@ -21,6 +21,7 @@ export const siteConfig = {
   email: "info@aroveamediaworks.in",
   address:
     "#511, 3rd Floor, Kunil Complex, Bendoorwell, Kankanady, Mangaluru-575002",
+  mapsUrl: "https://share.google/yqCr8FCSQrIsOXZlt",
 
   social: {
     instagram:
@@ -162,7 +163,7 @@ export const portfolioItems: PortfolioItem[] = [
   {
     slug: "isuzu-scab-z",
     title: "Isuzu S-CAB Z Campaign",
-    client: "Isuzu",
+    client: "Rainland Isuzu",
     category: "Corporate Shoots",
     hue: 200,
     image: "/portfolio/coastal-brew-product.png",
@@ -171,7 +172,7 @@ export const portfolioItems: PortfolioItem[] = [
   {
     slug: "shoolin-palace",
     title: "Shoolin Palace: Luxury Resort Reel",
-    client: "Shoolin Palace",
+    client: "The Shoolin Palace",
     category: "Corporate Shoots",
     hue: 340,
     image: "/portfolio/shoolin-palace.png",
@@ -268,10 +269,16 @@ export const featuredPortfolioSlugs = [
 ];
 
 export const clientLogos: string[] = [
-  ...featuredPortfolioSlugs
-    .map((slug) => portfolioItems.find((p) => p.slug === slug)?.client)
-    .filter((name): name is string => Boolean(name)),
+  "Rainland Isuzu",
+  "The Shoolin Palace",
+  "The Skin Clinic",
+  "Betta Restobar",
   "Rohan Corporation",
+  "The National Group",
+  "Hiypr",
+  "Bharath Beverages",
+  "Atomm Fitness",
+  "Dsign Edge",
 ];
 
 export const stats = [

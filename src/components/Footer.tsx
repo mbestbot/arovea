@@ -87,7 +87,17 @@ export default function Footer() {
         <div>
           <p className="eyebrow text-white/50">Get in touch</p>
           <ul className="mt-4 space-y-2.5 text-sm text-white/70">
-            <li>{siteConfig.location}</li>
+            <li>
+              <p className="text-white/50">Office</p>
+              <a
+                href={siteConfig.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-1 block leading-relaxed transition-colors hover:text-white"
+              >
+                {siteConfig.address}
+              </a>
+            </li>
             <li>
               <a href={siteConfig.phoneHref} className="transition-colors hover:text-white">
                 {siteConfig.phone}
@@ -102,6 +112,31 @@ export default function Footer() {
               </a>
             </li>
           </ul>
+        </div>
+      </div>
+
+      <div className="container-x pb-12">
+        <div className="overflow-hidden rounded-2xl border border-white/10">
+          <iframe
+            title="Arovea Media Works office location"
+            src={`https://maps.google.com/maps?q=${encodeURIComponent(
+              siteConfig.address
+            )}&z=15&output=embed`}
+            className="h-56 w-full grayscale sm:h-64"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+          <div className="flex items-center justify-between gap-4 border-t border-white/10 bg-white/[0.03] px-4 py-3 text-xs text-white/55">
+            <p>{siteConfig.name}</p>
+            <a
+              href={siteConfig.mapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-white/75 transition-colors hover:text-white"
+            >
+              Open in Maps
+            </a>
+          </div>
         </div>
       </div>
 
