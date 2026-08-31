@@ -180,12 +180,12 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     slug: "skin-clinic-mangalore",
-    title: "The Skin Clinic: Laser Therapy Reel",
+    title: "The Skin Clinic: Visit Experience",
     client: "The Skin Clinic",
     category: "Corporate Shoots",
     hue: 45,
-    image: "/portfolio/temp-card-3.png",
-    link: "https://www.instagram.com/reel/DXwb61rMTWw/?igsi=MTg5M255OXlkZ3hw",
+    image: "/portfolio/skin-clinic-experience.jpg",
+    link: "https://www.instagram.com/p/Dci2rl9CfjC/?igsi=MXBtNTVvdDhsMTk0dA==",
   },
   {
     slug: "betta-restobar",
